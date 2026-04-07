@@ -8,9 +8,12 @@
  * QM_Data_HTTP_Response data object.
  *
  * @package query-monitor
+ *
+ * @implements ArrayAccess<string,mixed>
  */
 
-class QM_Data_HTTP_Response {
+class QM_Data_HTTP_Response implements \ArrayAccess {
+	use QM_ArrayAccess;
 	/**
 	 * @var int
 	 */

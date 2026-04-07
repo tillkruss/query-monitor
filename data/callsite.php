@@ -8,9 +8,12 @@
  * Code location where an error or event occurred.
  *
  * @package query-monitor
+ *
+ * @implements ArrayAccess<string,mixed>
  */
 
-class QM_Data_Callsite {
+class QM_Data_Callsite implements \ArrayAccess {
+	use QM_ArrayAccess;
 	/**
 	 * @var string
 	 */

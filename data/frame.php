@@ -8,9 +8,12 @@
  * Stack trace frame.
  *
  * @package query-monitor
+ *
+ * @implements ArrayAccess<string,mixed>
  */
 
-class QM_Data_Stack_Frame {
+class QM_Data_Stack_Frame implements \ArrayAccess {
+	use QM_ArrayAccess;
 	/**
 	 * @var string
 	 */

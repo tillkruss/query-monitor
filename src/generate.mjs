@@ -502,11 +502,14 @@ function printExtractedClass( node ) {
 	lines.push( ` * ${ node.description }` );
 	lines.push( ' *' );
 	lines.push( ' * @package query-monitor' );
+	lines.push( ' *' );
+	lines.push( ' * @implements ArrayAccess<string,mixed>' );
 	lines.push( ' */' );
 
 	lines.push( '' );
 
-	lines.push( `class ${ node.name } {` );
+	lines.push( `class ${ node.name } implements \\ArrayAccess {` );
+	lines.push( '\tuse QM_ArrayAccess;' );
 
 	for ( let i = 0; i < node.properties.length; i++ ) {
 		const isLast = i === node.properties.length - 1;

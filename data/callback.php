@@ -8,9 +8,12 @@
  * Callback registered on a hook or block.
  *
  * @package query-monitor
+ *
+ * @implements ArrayAccess<string,mixed>
  */
 
-class QM_Data_Callback {
+class QM_Data_Callback implements \ArrayAccess {
+	use QM_ArrayAccess;
 	/**
 	 * @var 'function'|'method'|'static_method'|'closure'|'invokable'|'lambda'|'unknown'|'unknown_closure'
 	 */

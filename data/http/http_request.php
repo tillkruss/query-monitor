@@ -8,9 +8,12 @@
  * QM_Data_HTTP_Request data object.
  *
  * @package query-monitor
+ *
+ * @implements ArrayAccess<string,mixed>
  */
 
-class QM_Data_HTTP_Request {
+class QM_Data_HTTP_Request implements \ArrayAccess {
+	use QM_ArrayAccess;
 	/**
 	 * @phpstan-var array{
 	 *   method: string,

@@ -8,9 +8,12 @@
  * QM_Data_Post_Block data object.
  *
  * @package query-monitor
+ *
+ * @implements ArrayAccess<string,mixed>
  */
 
-class QM_Data_Post_Block {
+class QM_Data_Post_Block implements \ArrayAccess {
+	use QM_ArrayAccess;
 	/**
 	 * @var string|null
 	 */

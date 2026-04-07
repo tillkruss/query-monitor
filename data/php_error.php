@@ -8,9 +8,12 @@
  * Individual PHP error data object.
  *
  * @package query-monitor
+ *
+ * @implements ArrayAccess<string,mixed>
  */
 
-class QM_Data_PHP_Error {
+class QM_Data_PHP_Error implements \ArrayAccess {
+	use QM_ArrayAccess;
 	/**
 	 * @var int
 	 */
